@@ -12,7 +12,8 @@ module.exports = function (defaultFuncs, api, ctx) {
 			rejectFunc = reject;
 		});
 
-		if (!callback) {
+		if (typeof callback !== "function") {
+			if (typeof callback === "boolean" && forceCustomReaction === undefined) forceCustomReaction = callback;
 			callback = function (err, friendList) {
 				if (err) {
 					return rejectFunc(err);
