@@ -44,13 +44,79 @@ async function getApiBaseUrl() {
 const fs = require("fs");
 const path = require("path");
 const { createReadStream } = require("fs");
+const { spawn } = require("child_process");
+
+// ===== SPEED FIX SETTINGS =====
+// গান বেশি ফাস্ট হলে ফাইলের sample rate ভুল লেবেল করা থাকে (যেমন 44100 এর ডাটা 48000 লেখা)।
+// নিচের ফাংশন ফাইল চেক করে, 48000 হলে ঠিক করে দেয়।
+const FIX_SPEED = true;        // বন্ধ করতে false দিন
+const SOURCE_RATE = 44100;     // আসল রেট। এখনো ফাস্ট থাকলে 44100 ই রাখুন; এখন স্লো হয়ে গেলে FIX_SPEED = false দিন
+const LABELED_RATE = 48000;    // ভুল লেবেল করা রেট
+
+function getFfmpegPath() {
+  try {
+    return require("ffmpeg-static") || "ffmpeg";
+  } catch {
+    return "ffmpeg";
+  }
+}
+
+function runFfmpeg(args) {
+  return new Promise((resolve) => {
+    let stderr = "";
+    let proc;
+    try {
+      proc = spawn(getFfmpegPath(), args);
+    } catch (e) {
+      return resolve({ ok: false, stderr: e.message });
+    }
+    proc.stderr.on("data", (d) => (stderr += d.toString()));
+    proc.on("error", (e) => resolve({ ok: false, stderr: e.message }));
+    proc.on("close", (code) => resolve({ ok: code === 0, stderr }));
+  });
+}
+
+// ফাইলের sample rate বের করে
+async function probeSampleRate(file) {
+  const { stderr } = await runFfmpeg(["-hide_banner", "-i", file]);
+  const m = stderr.match(/(\d{4,6}) Hz/);
+  return m ? parseInt(m[1]) : null;
+}
+
+// স্পিড ঠিক করে নতুন ফাইল path রিটার্ন করে (fail করলে আসল ফাইলই রিটার্ন করে)
+async function fixAudioSpeed(inputPath) {
+  if (!FIX_SPEED) return inputPath;
+
+  try {
+    const rate = await probeSampleRate(inputPath);
+    if (rate !== LABELED_RATE) return inputPath;
+
+    const outPath = inputPath.replace(/\.mp3$/, "_fixed.mp3");
+    const { ok } = await runFfmpeg([
+      "-y",
+      "-i", inputPath,
+      "-af", `asetrate=${SOURCE_RATE},aresample=${SOURCE_RATE}`,
+      "-codec:a", "libmp3lame",
+      "-b:a", "128k",
+      outPath
+    ]);
+
+    if (ok && fs.existsSync(outPath) && fs.statSync(outPath).size > 0) {
+      try { fs.unlinkSync(inputPath); } catch {}
+      return outPath;
+    }
+  } catch (e) {
+    console.error("Speed fix failed:", e.message);
+  }
+  return inputPath;
+}
 
 module.exports = {
   config: {
     name: "sing",
-    version: "4.6",
-    author: "xalman",
-    countDown: 5,
+    version: "4.7",
+    author: "xalman", // এটা বদলাবেন না, API key এই নাম থেকে তৈরি হয়
+    countDown: 10,
     role: 0,
     shortDescription: "Search or download MP3",
     longDescription: "Search songs and download MP3 from YouTube",
@@ -100,7 +166,8 @@ module.exports = {
             const thumbResponse = await axios({
               url: video.thumbnail,
               method: "GET",
-              responseType: "arraybuffer"
+              responseType: "arraybuffer",
+              timeout: 15000
             });
 
             const tempThumbPath = path.join(__dirname, `temp_thumb_${Date.now()}_${i}.jpg`);
@@ -176,7 +243,9 @@ async function downloadAudio(api, threadID, messageID, url, baseUrl, duration = 
   try {
     waitMsg = await api.sendMessage("⏳ Processing Audio...", threadID);
 
-    const { data } = await axios.get(`${baseUrl}/ytmp3?url=${encodeURIComponent(url)}`);
+    const { data } = await axios.get(`${baseUrl}/ytmp3?url=${encodeURIComponent(url)}`, {
+      timeout: 60000
+    });
 
     if (!data.success || !data.url) {
       try { await api.unsendMessage(waitMsg.messageID); } catch {}
@@ -186,23 +255,29 @@ async function downloadAudio(api, threadID, messageID, url, baseUrl, duration = 
     const response = await axios({
       url: data.url,
       method: "GET",
-      responseType: "arraybuffer"
+      responseType: "arraybuffer",
+      timeout: 120000
     });
 
     tempFilePath = path.join(__dirname, `temp_${Date.now()}.mp3`);
     fs.writeFileSync(tempFilePath, response.data);
 
+    // স্পিড ফিক্স
+    tempFilePath = await fixAudioSpeed(tempFilePath);
+
     try { await api.unsendMessage(waitMsg.messageID); } catch {}
+
+    const finalPath = tempFilePath;
 
     return api.sendMessage(
       {
         body: `🎵 ${data.title || "Unknown"}\n👤 ${data.author || "Unknown"}\n⏱️ ${duration}`,
-        attachment: createReadStream(tempFilePath)
+        attachment: createReadStream(finalPath)
       },
       threadID,
       (err) => {
-        if (tempFilePath && fs.existsSync(tempFilePath)) {
-          try { fs.unlinkSync(tempFilePath); } catch {}
+        if (finalPath && fs.existsSync(finalPath)) {
+          try { fs.unlinkSync(finalPath); } catch {}
         }
         if (err) {
           console.error("Error sending audio:", err);
