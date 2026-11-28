@@ -26,7 +26,6 @@ scripts/events/data/leaveAttachment
 scripts/events/data/welcomeAttachment
 !scripts/events/tmp/.gitkeep
 
-account.txt
 cookie.txt
 .env
 *.log
