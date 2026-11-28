@@ -1,155 +1,155 @@
 # index.js
-Goat.newVersionDetected=Υσυ αяє υѕιηg νєяѕιση %1, тнє ℓαтєѕт νєяѕιση ιѕ %2. Ρℓєαѕє υρ∂αтє тσ υѕє тнє вσт вєттєя ву туριηg ιηтσ тнє ¢σηѕσℓє/cmd ¢σммαη∂: %3
-Goat.autoRestart1=Βσт ωιℓℓ αυтσ яєѕтαят ιη %1
-Goat.autoRestart2=Βσт ωιℓℓ αυтσ яєѕтαят ву ¢яση נσв: %1
-Goat.googleApiTokenExpired=Ԍσσgℓє ΛΡΙ яєƒяєѕн тσкєη нαѕ єχριяє∂ σя вєєη яєνσкє∂, ρℓєαѕє gєт α ηєω тσкєη αт https://developers.google.com/oauthplayground/
+Goat.newVersionDetected=Ꭹᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ᴠᴇʀຮɪᴏɴ %1, ᴛʜᴇ ʟᴀᴛᴇຮᴛ ᴠᴇʀຮɪᴏɴ ɪຮ %2. Ꮲʟᴇᴀຮᴇ ᴜᴘᴅᴀᴛᴇ ᴛᴏ ᴜຮᴇ ᴛʜᴇ ʙᴏᴛ ʙᴇᴛᴛᴇʀ ʙʏ ᴛʏᴘɪɴɢ ɪɴᴛᴏ ᴛʜᴇ ᴄᴏɴຮᴏʟᴇ/cmd ᴄᴏᴍᴍᴀɴᴅ: %3
+Goat.autoRestart1=Ᏼᴏᴛ ᴡɪʟʟ ᴀᴜᴛᴏ ʀᴇຮᴛᴀʀᴛ ɪɴ %1
+Goat.autoRestart2=Ᏼᴏᴛ ᴡɪʟʟ ᴀᴜᴛᴏ ʀᴇຮᴛᴀʀᴛ ʙʏ ᴄʀᴏɴ ᴊᴏʙ: %1
+Goat.googleApiTokenExpired=Ꮐᴏᴏɢʟᴇ ᎪᏢᏆ ʀᴇꜰʀᴇຮʜ ᴛᴏҡᴇɴ ʜᴀຮ ᴇхᴘɪʀᴇᴅ ᴏʀ ʙᴇᴇɴ ʀᴇᴠᴏҡᴇᴅ, ᴘʟᴇᴀຮᴇ ɢᴇᴛ ᴀ ɴᴇᴡ ᴛᴏҡᴇɴ ᴀᴛ https://developers.google.com/oauthplayground/
 
 # bot/login/login.js
-login.currentlyLogged=Ꮮσgιη ιη ρяσgяєѕѕ
-login.notFoundDirAccount=ᑕαηησт ƒιη∂ ƒιℓє %1
-login.loginToken=Ꮮσgιη ωιтн α¢¢єѕѕ тσкєη
-login.loginCookieString=Ꮮσgιη ωιтн ¢σσкιє ѕтяιηg
-login.loginCookieNetscape=Ꮮσgιη ωιтн ¢σσкιє ηєтѕ¢αρє
-login.loginCookieArray=Ꮮσgιη ωιтн ¢σσкιє αяяαу
-login.loginPassword=Ꮮσgιη ωιтн ємαιℓ & ραѕѕωσя∂...
-login.accountError=Ρℓєαѕє єηтєя тнє ƒυℓℓ ρєямιѕѕιση тσкєη ιη тнє ƒσям σƒ %1 σя ¢σσкιє ιη тнє ƒσям σƒ ѕтяιηg %2 σя ¢σσкιє ιη тнє ƒσям σƒ αяяαу:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n σя\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\nιηтσ тнє ƒιℓє %7
-login.cannotFindAccount=ᑕαηησт ƒιη∂ ƒα¢євσσк α¢¢συηт, ¢нσσѕє σηє σƒ тнє ƒσℓℓσωιηg σρтισηѕ (єηтєя тнє ηυмвєя тσ ¢нσσѕє σя ρяєѕѕ ∂σωη αη∂ υρ тσ ¢нσσѕє αη∂ єηтєя тσ ¢σηƒιям):
-login.chooseAccount=Ꮮσgιη ωιтн ємαιℓ αη∂ ραѕѕωσя∂
-login.chooseToken=Ꮮσgιη ωιтн тσкєη ƒυℓℓ ρєямιѕѕιση
-login.chooseCookieString=Ꮮσgιη ωιтн ¢σσкιє ѕтяιηg
-login.chooseCookieArray=Ꮮσgιη ωιтн ¢σσкιє αяяαу
-login.loginWith=Υσυ ¢нσσѕє тσ %1
-login.inputEmail=> Ρℓєαѕє єηтєя уσυя ємαιℓ (ι∂) σя ρнσηє ηυмвєя ƒα¢євσσк α¢¢συηт:
-login.inputPassword=> Ρℓєαѕє єηтєя уσυя ραѕѕωσя∂:
-login.input2FA=> Ρℓєαѕє єηтєя тнє 2FA ¢σ∂є (ℓєανє вℓαηк ιƒ уσυ ∂ση'т нανє 2FA єηαвℓє∂):
-login.inputToken=> Ρℓєαѕє єηтєя уσυя тσкєη ƒυℓℓ ρєямιѕѕιση (ѕтαят ωιт EAAAA):
-login.inputCookieString=> Ρℓєαѕє єηтєя уσυя ¢σσкιє ѕтяιηg:
-login.inputCookieArray=> Ρℓєαѕє єηтєя уσυя ¢σσкιє αяяαу:
-login.refreshCookie=Яєƒяєѕнιηg ¢σσкιє...
-login.refreshCookieError=Λη єяяσя σ¢¢υяяє∂ ωнєη яєƒяєѕнιηg тнє ¢σσкιє
-login.refreshCookieSuccess=Яєƒяєѕнє∂ ¢σσкιє ѕυ¢¢єѕѕƒυℓℓу, яєѕтαят тнє вσт тσ υѕє тнє ηєω ¢σσкιє
-login.refreshCookieWarning=Υσυ нανє єηαвℓє∂ тнє αυтσ яєƒяєѕн ¢σσкιє мσ∂є, вυт уσυ нανє ησт ¢σηƒιgυяє∂ ємαιℓ αη∂ ραѕѕωσя∂ ιη тнє ƒιℓє config.json
-login.tokenError=Τσкєη ιѕ ιηναℓι∂ σя єχριяє∂. Ρℓєαѕє єηтєя тнє ƒυℓℓ ρєямιѕѕιση тσкєη ιη тнє ƒσям σƒ %1 ιηтσ тнє ƒιℓє %2
-login.cookieError=ᑕσσкιє ιѕ ιηναℓι∂ σя єχριяє∂.
-login.loginPasswordError=Σяяσя σ¢¢υяяє∂ ωнєη ℓσggιηg ιη ωιтн ємαιℓ & ραѕѕωσя∂ ιη config.json
-login.loginSuccess=Ѕυ¢¢єѕѕƒυℓ ℓσgιη
-login.loginError=Λη єяяσя σ¢¢υяяє∂ ωнιℓє ѕιgηιηg ιη
-login.openDashboardSuccess=Ѕυ¢¢єѕѕƒυℓℓу σρєηє∂ вσт мαηαgємєηт ραgє
-login.openDashboardError=Λη єяяσя σ¢¢υяяє∂ ωнєη σρєηιηg тнє вσт мαηαgємєηт ραgє
-login.changeGbanData=ᗪΛΤΛ ΉΛЅ ΒΣΣΝ ᑕΉΛΝԌΣᗪ, ΙΤ ΙЅ ᑕՍЯЯΣΝΤᏞΥ ΙΜΡᎧЅЅΙΒᏞΣ ΤᎧ ᏞΛՍΝᑕΉ Λ ΒᎧΤ
-login.errorNoti=Λη єяяσя σ¢¢υяяє∂ ωнєη яєтяιєνιηg тнє мєѕѕαgє
-login.refreshFbstateSuccess=Яєƒяєѕнє∂ %1 ƒιℓє
-login.refreshFbstateError=Λη єяяσя σ¢¢υяяє∂ ωнєη яєƒяєѕнιηg тнє %1 ƒιℓє
-login.youAreBanned=Υσυ нανє вєєη вαηηє∂ ƒяσм тнє Goat-Bot ρяσנє¢т
-login.runBot=Ꮮαυη¢н вσт ѕυ¢¢єѕѕƒυℓℓу, ѕтαят яє¢єινιηg мєѕѕαgєѕ ƒяσм υѕєяѕ
-login.notLoggedIn=Λη єяяσя σ¢¢υяяє∂, ρℓєαѕє ¢нє¢к уσυя Ϝα¢євσσк α¢¢συηт αgαιη
-login.callBackError=Λη єяяσя σ¢¢υяяє∂ ωнєη ¢αℓℓвα¢к listenMqtt
-login.userBanned=Υσυ'νє вєєη вαηηє∂ ƒяσм υѕιηg α вσт!!
-login.checkGbanError=Λη єяяσя σ¢¢υяяє∂ ωнιℓє ¢нє¢кιηg GBAN, тяу υρ∂αтє ѕσυя¢є тσ ℓαтєѕт νєяѕιση (σρєη cmd αη∂ туρє: node update)
-login.gbanMessage=Υσυ нανє вєєη вαηηє∂ ƒяσм тнє Goat-Bot ρяσנє¢т ση %1 ƒσя тнє яєαѕση: %2\n» Τιмє: %3
-login.gbanMessageToDate=Υσυ нανє вєєη вαηηє∂ ƒяσм тнє Goat-Bot ρяσנє¢т ση %1 ƒσя тнє яєαѕση: %2\n» Τιмє: %3\n» Τσ ∂αтє: %4
-login.gbanAdminMessage=Սѕєя %1 нαѕ вєєη вαηηє∂ ƒяσм тнє Goat-Bot ρяσנє¢т ση %2 ƒσя тнє яєαѕση: %3
-login.openServerUptimeSuccess=🚀 Ꭷρєηє∂ υρтιмє ѕєяνєя: %1
-login.openServerUptimeError=Λη єяяσя нαѕ σ¢¢υяяє∂, ¢αηησт σρєη ѕєяνєя υρтιмє
-login.restartListenMessage=ListenMQTT яєѕтαят єηαвℓє∂ єνєяу %1
-login.stopRestartListenMessage=ListenMQTT яєѕтαят ∂ιѕαвℓє∂
-login.restartListenMessageError=Λη єяяσя σ¢¢υяяє∂ ωнєη яєѕтαятιηg ListenMQTT
-login.restartListenMessage2=Ѕυ¢¢єѕѕƒυℓℓу яєѕтαятє∂ ListenMQTT
-login.refreshCookieAfter=Яєƒяєѕнιηg ¢σσкιє αƒтєя %1
-login.listenMqttClose=ListenMQTT ¢ℓσѕє∂
-login.listenMqttCloseByUser=ListenMQTT ¢ℓσѕє∂ ву υѕєя
-login.retryCheckLiveCookie=Яєтяуιηg тσ ¢нє¢к ¢σσкιє... %1
-login.startBotSuccess=Βσт нαѕ вєєη ѕтαятє∂ ѕυ¢¢єѕѕƒυℓℓу, ѕтαят яє¢єινιηg мєѕѕαgєѕ ƒяσм υѕєяѕ
+login.currentlyLogged=Ꮮᴏɢɪɴ ɪɴ ᴘʀᴏɢʀᴇຮຮ
+login.notFoundDirAccount=Ꮯᴀɴɴᴏᴛ ꜰɪɴᴅ ꜰɪʟᴇ %1
+login.loginToken=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴀᴄᴄᴇຮຮ ᴛᴏҡᴇɴ
+login.loginCookieString=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏҡɪᴇ ຮᴛʀɪɴɢ
+login.loginCookieNetscape=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏҡɪᴇ ɴᴇᴛຮᴄᴀᴘᴇ
+login.loginCookieArray=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏҡɪᴇ ᴀʀʀᴀʏ
+login.loginPassword=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ & ᴘᴀຮຮᴡᴏʀᴅ...
+login.accountError=Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰᴜʟʟ ᴘᴇʀᴍɪຮຮɪᴏɴ ᴛᴏҡᴇɴ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ %1 ᴏʀ ᴄᴏᴏҡɪᴇ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ ຮᴛʀɪɴɢ %2 ᴏʀ ᴄᴏᴏҡɪᴇ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ ᴀʀʀᴀʏ:\n[\n  { name: %3, value: %4 },\n  { name: %5, value: %6 }\n]\n ᴏʀ\n[\n  { key: %3, value: %4 },\n  { key: %5, value: %6 }\n]\nɪɴᴛᴏ ᴛʜᴇ ꜰɪʟᴇ %7
+login.cannotFindAccount=Ꮯᴀɴɴᴏᴛ ꜰɪɴᴅ ꜰᴀᴄᴇʙᴏᴏҡ ᴀᴄᴄᴏᴜɴᴛ, ᴄʜᴏᴏຮᴇ ᴏɴᴇ ᴏꜰ ᴛʜᴇ ꜰᴏʟʟᴏᴡɪɴɢ ᴏᴘᴛɪᴏɴຮ (ᴇɴᴛᴇʀ ᴛʜᴇ ɴᴜᴍʙᴇʀ ᴛᴏ ᴄʜᴏᴏຮᴇ ᴏʀ ᴘʀᴇຮຮ ᴅᴏᴡɴ ᴀɴᴅ ᴜᴘ ᴛᴏ ᴄʜᴏᴏຮᴇ ᴀɴᴅ ᴇɴᴛᴇʀ ᴛᴏ ᴄᴏɴꜰɪʀᴍ):
+login.chooseAccount=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ ᴀɴᴅ ᴘᴀຮຮᴡᴏʀᴅ
+login.chooseToken=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴛᴏҡᴇɴ ꜰᴜʟʟ ᴘᴇʀᴍɪຮຮɪᴏɴ
+login.chooseCookieString=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏҡɪᴇ ຮᴛʀɪɴɢ
+login.chooseCookieArray=Ꮮᴏɢɪɴ ᴡɪᴛʜ ᴄᴏᴏҡɪᴇ ᴀʀʀᴀʏ
+login.loginWith=Ꭹᴏᴜ ᴄʜᴏᴏຮᴇ ᴛᴏ %1
+login.inputEmail=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴇᴍᴀɪʟ (ɪᴅ) ᴏʀ ᴘʜᴏɴᴇ ɴᴜᴍʙᴇʀ ꜰᴀᴄᴇʙᴏᴏҡ ᴀᴄᴄᴏᴜɴᴛ:
+login.inputPassword=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴘᴀຮຮᴡᴏʀᴅ:
+login.input2FA=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ᴛʜᴇ 2FA ᴄᴏᴅᴇ (ʟᴇᴀᴠᴇ ʙʟᴀɴҡ ɪꜰ ʏᴏᴜ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ 2FA ᴇɴᴀʙʟᴇᴅ):
+login.inputToken=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴛᴏҡᴇɴ ꜰᴜʟʟ ᴘᴇʀᴍɪຮຮɪᴏɴ (ຮᴛᴀʀᴛ ᴡɪᴛ EAAAA):
+login.inputCookieString=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴄᴏᴏҡɪᴇ ຮᴛʀɪɴɢ:
+login.inputCookieArray=> Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ʏᴏᴜʀ ᴄᴏᴏҡɪᴇ ᴀʀʀᴀʏ:
+login.refreshCookie=Ꮢᴇꜰʀᴇຮʜɪɴɢ ᴄᴏᴏҡɪᴇ...
+login.refreshCookieError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇຮʜɪɴɢ ᴛʜᴇ ᴄᴏᴏҡɪᴇ
+login.refreshCookieSuccess=Ꮢᴇꜰʀᴇຮʜᴇᴅ ᴄᴏᴏҡɪᴇ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ, ʀᴇຮᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴜຮᴇ ᴛʜᴇ ɴᴇᴡ ᴄᴏᴏҡɪᴇ
+login.refreshCookieWarning=Ꭹᴏᴜ ʜᴀᴠᴇ ᴇɴᴀʙʟᴇᴅ ᴛʜᴇ ᴀᴜᴛᴏ ʀᴇꜰʀᴇຮʜ ᴄᴏᴏҡɪᴇ ᴍᴏᴅᴇ, ʙᴜᴛ ʏᴏᴜ ʜᴀᴠᴇ ɴᴏᴛ ᴄᴏɴꜰɪɢᴜʀᴇᴅ ᴇᴍᴀɪʟ ᴀɴᴅ ᴘᴀຮຮᴡᴏʀᴅ ɪɴ ᴛʜᴇ ꜰɪʟᴇ config.json
+login.tokenError=Ꭲᴏҡᴇɴ ɪຮ ɪɴᴠᴀʟɪᴅ ᴏʀ ᴇхᴘɪʀᴇᴅ. Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ ᴛʜᴇ ꜰᴜʟʟ ᴘᴇʀᴍɪຮຮɪᴏɴ ᴛᴏҡᴇɴ ɪɴ ᴛʜᴇ ꜰᴏʀᴍ ᴏꜰ %1 ɪɴᴛᴏ ᴛʜᴇ ꜰɪʟᴇ %2
+login.cookieError=Ꮯᴏᴏҡɪᴇ ɪຮ ɪɴᴠᴀʟɪᴅ ᴏʀ ᴇхᴘɪʀᴇᴅ.
+login.loginPasswordError=Ꭼʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʟᴏɢɢɪɴɢ ɪɴ ᴡɪᴛʜ ᴇᴍᴀɪʟ & ᴘᴀຮຮᴡᴏʀᴅ ɪɴ config.json
+login.loginSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟ ʟᴏɢɪɴ
+login.loginError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ຮɪɢɴɪɴɢ ɪɴ
+login.openDashboardSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ᴏᴘᴇɴᴇᴅ ʙᴏᴛ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ ᴘᴀɢᴇ
+login.openDashboardError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴏᴘᴇɴɪɴɢ ᴛʜᴇ ʙᴏᴛ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ ᴘᴀɢᴇ
+login.changeGbanData=ᎠᎪᎢᎪ ᎻᎪᏚ ᏴᎬᎬΝ ᏟᎻᎪΝᏀᎬᎠ, ᏆᎢ ᏆᏚ ᏟᏌᏒᏒᎬΝᎢᏞᎩ ᏆᎷᏢᎧᏚᏚᏆᏴᏞᎬ ᎢᎧ ᏞᎪᏌΝᏟᎻ Ꭺ ᏴᎧᎢ
+login.errorNoti=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇᴛʀɪᴇᴠɪɴɢ ᴛʜᴇ ᴍᴇຮຮᴀɢᴇ
+login.refreshFbstateSuccess=Ꮢᴇꜰʀᴇຮʜᴇᴅ %1 ꜰɪʟᴇ
+login.refreshFbstateError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇຮʜɪɴɢ ᴛʜᴇ %1 ꜰɪʟᴇ
+login.youAreBanned=Ꭹᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ Goat-Bot ᴘʀᴏᴊᴇᴄᴛ
+login.runBot=Ꮮᴀᴜɴᴄʜ ʙᴏᴛ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ, ຮᴛᴀʀᴛ ʀᴇᴄᴇɪᴠɪɴɢ ᴍᴇຮຮᴀɢᴇຮ ꜰʀᴏᴍ ᴜຮᴇʀຮ
+login.notLoggedIn=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ, ᴘʟᴇᴀຮᴇ ᴄʜᴇᴄҡ ʏᴏᴜʀ Ϝᴀᴄᴇʙᴏᴏҡ ᴀᴄᴄᴏᴜɴᴛ ᴀɢᴀɪɴ
+login.callBackError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴀʟʟʙᴀᴄҡ listenMqtt
+login.userBanned=Ꭹᴏᴜ'ᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴜຮɪɴɢ ᴀ ʙᴏᴛ!!
+login.checkGbanError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴄʜᴇᴄҡɪɴɢ GBAN, ᴛʀʏ ᴜᴘᴅᴀᴛᴇ ຮᴏᴜʀᴄᴇ ᴛᴏ ʟᴀᴛᴇຮᴛ ᴠᴇʀຮɪᴏɴ (ᴏᴘᴇɴ cmd ᴀɴᴅ ᴛʏᴘᴇ: node update)
+login.gbanMessage=Ꭹᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ Goat-Bot ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %1 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀຮᴏɴ: %2\n» Ꭲɪᴍᴇ: %3
+login.gbanMessageToDate=Ꭹᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ Goat-Bot ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %1 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀຮᴏɴ: %2\n» Ꭲɪᴍᴇ: %3\n» Ꭲᴏ ᴅᴀᴛᴇ: %4
+login.gbanAdminMessage=Ꮜຮᴇʀ %1 ʜᴀຮ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴛʜᴇ Goat-Bot ᴘʀᴏᴊᴇᴄᴛ ᴏɴ %2 ꜰᴏʀ ᴛʜᴇ ʀᴇᴀຮᴏɴ: %3
+login.openServerUptimeSuccess=🚀 Ꭷᴘᴇɴᴇᴅ ᴜᴘᴛɪᴍᴇ ຮᴇʀᴠᴇʀ: %1
+login.openServerUptimeError=Ꭺɴ ᴇʀʀᴏʀ ʜᴀຮ ᴏᴄᴄᴜʀʀᴇᴅ, ᴄᴀɴɴᴏᴛ ᴏᴘᴇɴ ຮᴇʀᴠᴇʀ ᴜᴘᴛɪᴍᴇ
+login.restartListenMessage=ListenMQTT ʀᴇຮᴛᴀʀᴛ ᴇɴᴀʙʟᴇᴅ ᴇᴠᴇʀʏ %1
+login.stopRestartListenMessage=ListenMQTT ʀᴇຮᴛᴀʀᴛ ᴅɪຮᴀʙʟᴇᴅ
+login.restartListenMessageError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇຮᴛᴀʀᴛɪɴɢ ListenMQTT
+login.restartListenMessage2=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ʀᴇຮᴛᴀʀᴛᴇᴅ ListenMQTT
+login.refreshCookieAfter=Ꮢᴇꜰʀᴇຮʜɪɴɢ ᴄᴏᴏҡɪᴇ ᴀꜰᴛᴇʀ %1
+login.listenMqttClose=ListenMQTT ᴄʟᴏຮᴇᴅ
+login.listenMqttCloseByUser=ListenMQTT ᴄʟᴏຮᴇᴅ ʙʏ ᴜຮᴇʀ
+login.retryCheckLiveCookie=Ꮢᴇᴛʀʏɪɴɢ ᴛᴏ ᴄʜᴇᴄҡ ᴄᴏᴏҡɪᴇ... %1
+login.startBotSuccess=Ᏼᴏᴛ ʜᴀຮ ʙᴇᴇɴ ຮᴛᴀʀᴛᴇᴅ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ, ຮᴛᴀʀᴛ ʀᴇᴄᴇɪᴠɪɴɢ ᴍᴇຮຮᴀɢᴇຮ ꜰʀᴏᴍ ᴜຮᴇʀຮ
 
-version.tooOldVersion=Υσυ αяє υѕιηg α тσσ σℓ∂ νєяѕιση σƒ Goat-Bot, ρℓєαѕє υρ∂αтє тσ тнє ℓαтєѕт νєяѕιση ву туριηg тнє ¢σммαη∂: %1 ιηтσ тнє cmd/¢σηѕσℓє/тєямιηαℓ/ѕнєℓℓ
+version.tooOldVersion=Ꭹᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ᴀ ᴛᴏᴏ ᴏʟᴅ ᴠᴇʀຮɪᴏɴ ᴏꜰ Goat-Bot, ᴘʟᴇᴀຮᴇ ᴜᴘᴅᴀᴛᴇ ᴛᴏ ᴛʜᴇ ʟᴀᴛᴇຮᴛ ᴠᴇʀຮɪᴏɴ ʙʏ ᴛʏᴘɪɴɢ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ: %1 ɪɴᴛᴏ ᴛʜᴇ cmd/ᴄᴏɴຮᴏʟᴇ/ᴛᴇʀᴍɪɴᴀʟ/ຮʜᴇʟʟ
 
 # bot/custom.js
-custom.refreshedFb_dtsg=Яєƒяєѕнє∂ fb_dtsg αη∂ jazoest ѕυ¢¢єѕѕƒυℓℓу
-custom.refreshedFb_dtsgError=Λη єяяσя σ¢¢υяяє∂ ωнєη яєƒяєѕнιηg fb_dtsg αη∂ jazoest
+custom.refreshedFb_dtsg=Ꮢᴇꜰʀᴇຮʜᴇᴅ fb_dtsg ᴀɴᴅ jazoest ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ
+custom.refreshedFb_dtsgError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ʀᴇꜰʀᴇຮʜɪɴɢ fb_dtsg ᴀɴᴅ jazoest
 
 # bot/login/loadData.js
-loadData.loadThreadDataSuccess=Ꮮσα∂є∂ %1 gяσυρ'ѕ ∂αтα ѕυ¢¢єѕѕƒυℓℓу!
-loadData.loadUserDataSuccess=Ꮮσα∂є∂ %1 υѕєя'ѕ ∂αтα ѕυ¢¢єѕѕƒυℓℓу!
-loadData.refreshingThreadData=Սρ∂αтιηg тнє ιηƒσямαтιση σƒ тнє gяσυρѕ...
-loadData.refreshThreadDataSuccess=Սρ∂αтє∂ ιηƒσямαтιση σƒ %1 gяσυρ!
-loadData.refreshThreadDataError=Ѕσмєтнιηg ωєηт ωяσηg ωнєη υρ∂αтιηg тнє gяσυρѕ ιηƒσямαтιση!
+loadData.loadThreadDataSuccess=Ꮮᴏᴀᴅᴇᴅ %1 ɢʀᴏᴜᴘ'ຮ ᴅᴀᴛᴀ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ!
+loadData.loadUserDataSuccess=Ꮮᴏᴀᴅᴇᴅ %1 ᴜຮᴇʀ'ຮ ᴅᴀᴛᴀ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ!
+loadData.refreshingThreadData=Ꮜᴘᴅᴀᴛɪɴɢ ᴛʜᴇ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ɢʀᴏᴜᴘຮ...
+loadData.refreshThreadDataSuccess=Ꮜᴘᴅᴀᴛᴇᴅ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ ᴏꜰ %1 ɢʀᴏᴜᴘ!
+loadData.refreshThreadDataError=Ꮪᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ ᴡʜᴇɴ ᴜᴘᴅᴀᴛɪɴɢ ᴛʜᴇ ɢʀᴏᴜᴘຮ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ!
 
 # bot/login/loadScripts.js
-loadScripts.loadScriptsError=Τнє %1 ƒιℓєѕ нανє αη єяяσя ∂υяιηg ℓσα∂ιηg:
-loadScripts.loadScriptsNotMatchOrigin=Τнє %1 ƒιℓєѕ ∂σ ησт мαт¢н тнє σяιgιηαℓ ƒιℓєѕ ση тнє gιтнυв ρяσנє¢т, мαкє ѕυяє тнαт тнєѕє ¢σммαη∂ ƒιℓєѕ αяє яєℓιαвℓє:
-loadScripts.NOT_FOUND=ΝᎧΤ ϜᎧՍΝᗪ ΙΝ ΤΉΣ ᎧЯΙԌΙΝΛᏞ ЅᎧՍЯᑕΣ ᑕᎧᗪΣ:
-loadScripts.NOT_MATCH=ᗪᎧΣЅ ΝᎧΤ ΜΛΤᑕΉ ΤΉΣ ᎧЯΙԌΙΝΛᏞ ЅᎧՍЯᑕΣ ᑕᎧᗪΣ:
+loadScripts.loadScriptsError=Ꭲʜᴇ %1 ꜰɪʟᴇຮ ʜᴀᴠᴇ ᴀɴ ᴇʀʀᴏʀ ᴅᴜʀɪɴɢ ʟᴏᴀᴅɪɴɢ:
+loadScripts.loadScriptsNotMatchOrigin=Ꭲʜᴇ %1 ꜰɪʟᴇຮ ᴅᴏ ɴᴏᴛ ᴍᴀᴛᴄʜ ᴛʜᴇ ᴏʀɪɢɪɴᴀʟ ꜰɪʟᴇຮ ᴏɴ ᴛʜᴇ ɢɪᴛʜᴜʙ ᴘʀᴏᴊᴇᴄᴛ, ᴍᴀҡᴇ ຮᴜʀᴇ ᴛʜᴀᴛ ᴛʜᴇຮᴇ ᴄᴏᴍᴍᴀɴᴅ ꜰɪʟᴇຮ ᴀʀᴇ ʀᴇʟɪᴀʙʟᴇ:
+loadScripts.NOT_FOUND=ΝᎧᎢ ϜᎧᏌΝᎠ ᏆΝ ᎢᎻᎬ ᎧᏒᏆᏀᏆΝᎪᏞ ᏚᎧᏌᏒᏟᎬ ᏟᎧᎠᎬ:
+loadScripts.NOT_MATCH=ᎠᎧᎬᏚ ΝᎧᎢ ᎷᎪᎢᏟᎻ ᎢᎻᎬ ᎧᏒᏆᏀᏆΝᎪᏞ ᏚᎧᏌᏒᏟᎬ ᏟᎧᎠᎬ:
 
 # bot/login/socketIO.js
-socketIO.connected=ᑕσηηє¢тє∂ тσ socket.io ѕєяνєя
-socketIO.error=Λη єяяσя σ¢¢υяяє∂ ωнєη ¢σηηє¢тιηg тσ тнє socket.io ѕєяνєя
+socketIO.connected=Ꮯᴏɴɴᴇᴄᴛᴇᴅ ᴛᴏ socket.io ຮᴇʀᴠᴇʀ
+socketIO.error=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛᴏ ᴛʜᴇ socket.io ຮᴇʀᴠᴇʀ
 
 # bot/handler/handlerCheckData.js
-handlerCheckData.cantCreateThread=Ԍяσυρѕ ωιтн ι∂ '%1' ¢αηησт вє ωяιттєη тσ тнє ∂αтαвαѕє!
-handlerCheckData.cantCreateUser=Սѕєяѕ ωιтн ι∂ '%1' ¢αηησт вє ωяιттєη тσ тнє ∂αтαвαѕє!
+handlerCheckData.cantCreateThread=Ꮐʀᴏᴜᴘຮ ᴡɪᴛʜ ɪᴅ '%1' ᴄᴀɴɴᴏᴛ ʙᴇ ᴡʀɪᴛᴛᴇɴ ᴛᴏ ᴛʜᴇ ᴅᴀᴛᴀʙᴀຮᴇ!
+handlerCheckData.cantCreateUser=Ꮜຮᴇʀຮ ᴡɪᴛʜ ɪᴅ '%1' ᴄᴀɴɴᴏᴛ ʙᴇ ᴡʀɪᴛᴛᴇɴ ᴛᴏ ᴛʜᴇ ᴅᴀᴛᴀʙᴀຮᴇ!
 
 # bot/handler/handlerEvents.js
-handlerEvents.userBanned=Υσυ нανє вєєη вαηηє∂ ƒяσм υѕιηg тнє вσт\n» Яєαѕση: %1\n» Τιмє: %2\n» Սѕєя Ιᗪ: %3
-handlerEvents.threadBanned=Τнιѕ gяσυρ нαѕ вєєη вαηηє∂ ƒяσм υѕιηg тнє вσт\n» Яєαѕση: %1\n» Τιмє: %2\n» Τняєα∂ Ιᗪ: %3
-handlerEvents.onlyAdminBox=Τнιѕ gяσυρ ιѕ ¢υяяєηтℓу єηαвℓє∂ σηℓу gяσυρ α∂мιηιѕтяαтσяѕ ¢αη υѕє тнє вσт
-handlerEvents.onlyAdminBot=❌ | ᑕυяяєηтℓу σηℓу вσт'ѕ α∂мιη ¢αη υѕє вσт
-handlerEvents.commandNotFound=ᑕσммαη∂ "%1" ∂σєѕ ησт єχιѕт, туρє %2help тσ ѕєє αℓℓ αναιℓαвℓє ¢σммαη∂ѕ
-handlerEvents.commandNotFound2=Τнє ¢σммαη∂ уσυ αяє υѕιηg ∂σєѕ ησт єχιѕт, туρє %1help тσ ѕєє αℓℓ αναιℓαвℓє ¢σммαη∂ѕ
-handlerEvents.commandSyntaxError=Τнє ¢σммαη∂ уσυ αяє υѕιηg ιѕ ωяσηg ѕуηтαχ, ρℓєαѕє туρє %1help %2 тσ ѕєє тнє ∂єтαιℓѕ σƒ нσω тσ υѕє тнιѕ ¢σммαη∂
-handlerEvents.onlyAdmin=❌ | Ꭷηℓу gяσυρ α∂мιηιѕтяαтσяѕ ¢αη υѕє тнє ¢σммαη∂ "%1"
-handlerEvents.onlyAdminToUseOnReply=❌ | Ꭷηℓу gяσυρ α∂мιηιѕтяαтσяѕ ¢αη υѕє тнє яєρℓу ƒυη¢тιση σƒ тнє ¢σммαη∂ "%1"
-handlerEvents.onlyAdminToUseOnReaction=❌ | Ꭷηℓу gяσυρ α∂мιηιѕтяαтσяѕ ¢αη υѕє тнє яєα¢тιση ƒυη¢тιση σƒ тнє ¢σммαη∂ "%1"
-handlerEvents.onlyAdminBot2=❌ | Ꭷηℓу вσт'ѕ α∂мιη ¢αη υѕє тнє ¢σммαη∂ "%1"
-handlerEvents.onlyAdminBot2ToUseOnReply=❌ | Ꭷηℓу вσт'ѕ α∂мιη ¢αη υѕє тнє яєρℓу ƒυη¢тιση σƒ тнє ¢σммαη∂ "%1"
-handlerEvents.onlyAdminBot2ToUseOnReaction=❌ | Ꭷηℓу вσт'ѕ α∂мιη ¢αη υѕє тнє яєα¢тιση ƒυη¢тιση σƒ тнє ¢σммαη∂ "%1"
-handlerEvents.waitingForCommand=⏱ Υσυ αяє ιη тнє ωαιтιηg тιмє тσ υѕє тнιѕ ¢σммαη∂, ρℓєαѕє ¢σмє вα¢к αƒтєя %1ѕ
-handlerEvents.errorOccurred=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred2=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ αт ¢σммαη∂ onChat ιη ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred3=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ ωнєη єχє¢υтιηg onReply αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred4=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ ωнєη єχє¢υтιηg onReaction αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred5=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ ωнєη єχє¢υтιηg onEvent αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred6=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ ωнєη єχє¢υтιηg onEvent αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.errorOccurred7=❌ [ %1 ]\nΛη єяяσя σ¢¢υяяє∂ ωнєη єχє¢υтιηg onAnyEvent αт ¢σммαη∂ "%2"\n\n%3
-handlerEvents.cannotFindCommandName=❌ ᑕαηησт ƒιη∂ ¢σммαη∂ ηαмє тσ єχє¢υтє тнιѕ яєρℓу!
-handlerEvents.cannotFindCommand=❌ ᑕαηησт ƒιη∂ ¢σммαη∂ "%1" тσ єχє¢υтє тнιѕ яєρℓу!
+handlerEvents.userBanned=Ꭹᴏᴜ ʜᴀᴠᴇ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴜຮɪɴɢ ᴛʜᴇ ʙᴏᴛ\n» Ꮢᴇᴀຮᴏɴ: %1\n» Ꭲɪᴍᴇ: %2\n» Ꮜຮᴇʀ ᏆᎠ: %3
+handlerEvents.threadBanned=Ꭲʜɪຮ ɢʀᴏᴜᴘ ʜᴀຮ ʙᴇᴇɴ ʙᴀɴɴᴇᴅ ꜰʀᴏᴍ ᴜຮɪɴɢ ᴛʜᴇ ʙᴏᴛ\n» Ꮢᴇᴀຮᴏɴ: %1\n» Ꭲɪᴍᴇ: %2\n» Ꭲʜʀᴇᴀᴅ ᏆᎠ: %3
+handlerEvents.onlyAdminBox=Ꭲʜɪຮ ɢʀᴏᴜᴘ ɪຮ ᴄᴜʀʀᴇɴᴛʟʏ ᴇɴᴀʙʟᴇᴅ ᴏɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪຮᴛʀᴀᴛᴏʀຮ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ʙᴏᴛ
+handlerEvents.onlyAdminBot=❌ | Ꮯᴜʀʀᴇɴᴛʟʏ ᴏɴʟʏ ʙᴏᴛ'ຮ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜຮᴇ ʙᴏᴛ
+handlerEvents.commandNotFound=Ꮯᴏᴍᴍᴀɴᴅ "%1" ᴅᴏᴇຮ ɴᴏᴛ ᴇхɪຮᴛ, ᴛʏᴘᴇ %2help ᴛᴏ ຮᴇᴇ ᴀʟʟ ᴀᴠᴀɪʟᴀʙʟᴇ ᴄᴏᴍᴍᴀɴᴅຮ
+handlerEvents.commandNotFound2=Ꭲʜᴇ ᴄᴏᴍᴍᴀɴᴅ ʏᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ᴅᴏᴇຮ ɴᴏᴛ ᴇхɪຮᴛ, ᴛʏᴘᴇ %1help ᴛᴏ ຮᴇᴇ ᴀʟʟ ᴀᴠᴀɪʟᴀʙʟᴇ ᴄᴏᴍᴍᴀɴᴅຮ
+handlerEvents.commandSyntaxError=Ꭲʜᴇ ᴄᴏᴍᴍᴀɴᴅ ʏᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ɪຮ ᴡʀᴏɴɢ ຮʏɴᴛᴀх, ᴘʟᴇᴀຮᴇ ᴛʏᴘᴇ %1help %2 ᴛᴏ ຮᴇᴇ ᴛʜᴇ ᴅᴇᴛᴀɪʟຮ ᴏꜰ ʜᴏᴡ ᴛᴏ ᴜຮᴇ ᴛʜɪຮ ᴄᴏᴍᴍᴀɴᴅ
+handlerEvents.onlyAdmin=❌ | Ꭷɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪຮᴛʀᴀᴛᴏʀຮ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.onlyAdminToUseOnReply=❌ | Ꭷɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪຮᴛʀᴀᴛᴏʀຮ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ʀᴇᴘʟʏ ꜰᴜɴᴄᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.onlyAdminToUseOnReaction=❌ | Ꭷɴʟʏ ɢʀᴏᴜᴘ ᴀᴅᴍɪɴɪຮᴛʀᴀᴛᴏʀຮ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ʀᴇᴀᴄᴛɪᴏɴ ꜰᴜɴᴄᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.onlyAdminBot2=❌ | Ꭷɴʟʏ ʙᴏᴛ'ຮ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.onlyAdminBot2ToUseOnReply=❌ | Ꭷɴʟʏ ʙᴏᴛ'ຮ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ʀᴇᴘʟʏ ꜰᴜɴᴄᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.onlyAdminBot2ToUseOnReaction=❌ | Ꭷɴʟʏ ʙᴏᴛ'ຮ ᴀᴅᴍɪɴ ᴄᴀɴ ᴜຮᴇ ᴛʜᴇ ʀᴇᴀᴄᴛɪᴏɴ ꜰᴜɴᴄᴛɪᴏɴ ᴏꜰ ᴛʜᴇ ᴄᴏᴍᴍᴀɴᴅ "%1"
+handlerEvents.waitingForCommand=⏱ Ꭹᴏᴜ ᴀʀᴇ ɪɴ ᴛʜᴇ ᴡᴀɪᴛɪɴɢ ᴛɪᴍᴇ ᴛᴏ ᴜຮᴇ ᴛʜɪຮ ᴄᴏᴍᴍᴀɴᴅ, ᴘʟᴇᴀຮᴇ ᴄᴏᴍᴇ ʙᴀᴄҡ ᴀꜰᴛᴇʀ %1ຮ
+handlerEvents.errorOccurred=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred2=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ onChat ɪɴ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred3=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴇхᴇᴄᴜᴛɪɴɢ onReply ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred4=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴇхᴇᴄᴜᴛɪɴɢ onReaction ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred5=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴇхᴇᴄᴜᴛɪɴɢ onEvent ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred6=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴇхᴇᴄᴜᴛɪɴɢ onEvent ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.errorOccurred7=❌ [ %1 ]\nᎪɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴇхᴇᴄᴜᴛɪɴɢ onAnyEvent ᴀᴛ ᴄᴏᴍᴍᴀɴᴅ "%2"\n\n%3
+handlerEvents.cannotFindCommandName=❌ Ꮯᴀɴɴᴏᴛ ꜰɪɴᴅ ᴄᴏᴍᴍᴀɴᴅ ɴᴀᴍᴇ ᴛᴏ ᴇхᴇᴄᴜᴛᴇ ᴛʜɪຮ ʀᴇᴘʟʏ!
+handlerEvents.cannotFindCommand=❌ Ꮯᴀɴɴᴏᴛ ꜰɪɴᴅ ᴄᴏᴍᴍᴀɴᴅ "%1" ᴛᴏ ᴇхᴇᴄᴜᴛᴇ ᴛʜɪຮ ʀᴇᴘʟʏ!
 
 # bot/autoUptime.js
-autoUptime.autoUptimeTurnedOn=ΛυтσՍρтιмє мσ∂є тυяηє∂ ση
+autoUptime.autoUptimeTurnedOn=ᎪᴜᴛᴏᏌᴘᴛɪᴍᴇ ᴍᴏᴅᴇ ᴛᴜʀɴᴇᴅ ᴏɴ
 
 # database/controller/index.js
-indexController.connectingMongoDB=ᑕσηηє¢тιηg α MONGODB ∂αтαвαѕє
-indexController.connectMongoDBSuccess=Ѕυ¢¢єѕѕƒυℓℓу ¢σηηє¢тє∂ mongodb ∂αтαвαѕє!
-indexController.connectMongoDBError=Λη єяяσя σ¢¢υяяє∂ ωнєη ¢σηηє¢тιηg тнє Μσηgσ∂в ∂αтαвαѕє:
-indexController.connectingMySQL=ᑕσηηє¢тιηg α SQLITE ∂αтαвαѕє
-indexController.connectMySQLSuccess=Ѕυ¢¢єѕѕƒυℓℓу ¢σηηє¢тє∂ SQLITE ∂αтαвαѕє!
-indexController.connectMySQLError=Λη єяяσя σ¢¢υяяє∂ ωнιℓє ¢σηηє¢тιηg тσ α SQLITE ∂αтαвαѕє:
+indexController.connectingMongoDB=Ꮯᴏɴɴᴇᴄᴛɪɴɢ ᴀ MONGODB ᴅᴀᴛᴀʙᴀຮᴇ
+indexController.connectMongoDBSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ᴄᴏɴɴᴇᴄᴛᴇᴅ mongodb ᴅᴀᴛᴀʙᴀຮᴇ!
+indexController.connectMongoDBError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜᴇɴ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛʜᴇ Ꮇᴏɴɢᴏᴅʙ ᴅᴀᴛᴀʙᴀຮᴇ:
+indexController.connectingMySQL=Ꮯᴏɴɴᴇᴄᴛɪɴɢ ᴀ SQLITE ᴅᴀᴛᴀʙᴀຮᴇ
+indexController.connectMySQLSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ᴄᴏɴɴᴇᴄᴛᴇᴅ SQLITE ᴅᴀᴛᴀʙᴀຮᴇ!
+indexController.connectMySQLError=Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ ᴡʜɪʟᴇ ᴄᴏɴɴᴇᴄᴛɪɴɢ ᴛᴏ ᴀ SQLITE ᴅᴀᴛᴀʙᴀຮᴇ:
 
 # updater.js
-updater.updateTooFast=Ρℓєαѕє ωαιт αт ℓєαѕт 5 мιηυтєѕ αƒтєя тнє ℓαтєѕт ¢σммιт тσ υρ∂αтє ωιтнσυт єяяσя, %1 мιηυтєѕ %2 ѕє¢ση∂ѕ ℓєƒт
-updater.latestVersion=Υσυ αяє υѕιηg тнє ℓαтєѕт νєяѕιση
-updater.cantFindVersion=Υσυ αяє υѕιηg αη υη∂єƒιηє∂ νєяѕιση (%1), ρℓєαѕє ¢нє¢к уσυя package.json ƒιℓє αgαιη
-updater.newVersions=Τнєяє αяє %1 ηєω νєяѕισηѕ тσ υρ∂αтє, ѕтαятιηg тσ υρ∂αтє...
-updater.updateSuccess=Սρ∂αтє ѕυ¢¢єѕѕƒυℓℓу%1
-updater.configChanged=Τнє %1 нαѕ вєєη ¢нαηgє∂, ρℓєαѕє ¢нє¢к уσυя config.json ƒιℓє αgαιη
-updater.installingPackages=Ιηѕтαℓℓιηg ∂єρєη∂єη¢ιєѕ ƒσя вσт...
-updater.installSuccess=Ιηѕтαℓℓє∂ ∂єρєη∂єη¢ιєѕ ѕυ¢¢єѕѕƒυℓℓу, яєѕтαят тнє вσт тσ υѕє тнє ηєω νєяѕιση
-updater.backupSuccess=Ѕυ¢¢єѕѕƒυℓℓу вα¢кє∂ υρ ¢нαηgє∂ ƒιℓєѕ, ѕєє ιη тнє %1 ƒσℓ∂єя
-updater.restartToApply=. Яєѕтαят тнє вσт тσ αρρℓу тнє ηєω νєяѕιση
-updater.skipFile=Τнєяє ιѕ α ηєω νєяѕιση σƒ тнє %1 ƒιℓє, вυт уσυ нανє ѕкιρρє∂ тнιѕ ƒιℓє ∂υяιηg тнє υρ∂αтє ρяσ¢єѕѕ ωιтн тнє ¢σммєηт %2 ιη тнιѕ ƒιℓє
+updater.updateTooFast=Ꮲʟᴇᴀຮᴇ ᴡᴀɪᴛ ᴀᴛ ʟᴇᴀຮᴛ 5 ᴍɪɴᴜᴛᴇຮ ᴀꜰᴛᴇʀ ᴛʜᴇ ʟᴀᴛᴇຮᴛ ᴄᴏᴍᴍɪᴛ ᴛᴏ ᴜᴘᴅᴀᴛᴇ ᴡɪᴛʜᴏᴜᴛ ᴇʀʀᴏʀ, %1 ᴍɪɴᴜᴛᴇຮ %2 ຮᴇᴄᴏɴᴅຮ ʟᴇꜰᴛ
+updater.latestVersion=Ꭹᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ᴛʜᴇ ʟᴀᴛᴇຮᴛ ᴠᴇʀຮɪᴏɴ
+updater.cantFindVersion=Ꭹᴏᴜ ᴀʀᴇ ᴜຮɪɴɢ ᴀɴ ᴜɴᴅᴇꜰɪɴᴇᴅ ᴠᴇʀຮɪᴏɴ (%1), ᴘʟᴇᴀຮᴇ ᴄʜᴇᴄҡ ʏᴏᴜʀ package.json ꜰɪʟᴇ ᴀɢᴀɪɴ
+updater.newVersions=Ꭲʜᴇʀᴇ ᴀʀᴇ %1 ɴᴇᴡ ᴠᴇʀຮɪᴏɴຮ ᴛᴏ ᴜᴘᴅᴀᴛᴇ, ຮᴛᴀʀᴛɪɴɢ ᴛᴏ ᴜᴘᴅᴀᴛᴇ...
+updater.updateSuccess=Ꮜᴘᴅᴀᴛᴇ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ%1
+updater.configChanged=Ꭲʜᴇ %1 ʜᴀຮ ʙᴇᴇɴ ᴄʜᴀɴɢᴇᴅ, ᴘʟᴇᴀຮᴇ ᴄʜᴇᴄҡ ʏᴏᴜʀ config.json ꜰɪʟᴇ ᴀɢᴀɪɴ
+updater.installingPackages=Ꮖɴຮᴛᴀʟʟɪɴɢ ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇຮ ꜰᴏʀ ʙᴏᴛ...
+updater.installSuccess=Ꮖɴຮᴛᴀʟʟᴇᴅ ᴅᴇᴘᴇɴᴅᴇɴᴄɪᴇຮ ຮᴜᴄᴄᴇຮຮꜰᴜʟʟʏ, ʀᴇຮᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴜຮᴇ ᴛʜᴇ ɴᴇᴡ ᴠᴇʀຮɪᴏɴ
+updater.backupSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ʙᴀᴄҡᴇᴅ ᴜᴘ ᴄʜᴀɴɢᴇᴅ ꜰɪʟᴇຮ, ຮᴇᴇ ɪɴ ᴛʜᴇ %1 ꜰᴏʟᴅᴇʀ
+updater.restartToApply=. Ꮢᴇຮᴛᴀʀᴛ ᴛʜᴇ ʙᴏᴛ ᴛᴏ ᴀᴘᴘʟʏ ᴛʜᴇ ɴᴇᴡ ᴠᴇʀຮɪᴏɴ
+updater.skipFile=Ꭲʜᴇʀᴇ ɪຮ ᴀ ɴᴇᴡ ᴠᴇʀຮɪᴏɴ ᴏꜰ ᴛʜᴇ %1 ꜰɪʟᴇ, ʙᴜᴛ ʏᴏᴜ ʜᴀᴠᴇ ຮҡɪᴘᴘᴇᴅ ᴛʜɪຮ ꜰɪʟᴇ ᴅᴜʀɪɴɢ ᴛʜᴇ ᴜᴘᴅᴀᴛᴇ ᴘʀᴏᴄᴇຮຮ ᴡɪᴛʜ ᴛʜᴇ ᴄᴏᴍᴍᴇɴᴛ %2 ɪɴ ᴛʜɪຮ ꜰɪʟᴇ
 
 # dashboard/routes/verifyfbid.js
-verifyfbid.sendCode=Υσυя νєяιƒι¢αтιση ¢σ∂є ιѕ:\n%1\nΤнє νєяιƒι¢αтιση ¢σ∂є ιѕ ναℓι∂ ƒσя %2 мιηυтєѕ
+verifyfbid.sendCode=Ꭹᴏᴜʀ ᴠᴇʀɪꜰɪᴄᴀᴛɪᴏɴ ᴄᴏᴅᴇ ɪຮ:\n%1\nᎢʜᴇ ᴠᴇʀɪꜰɪᴄᴀᴛɪᴏɴ ᴄᴏᴅᴇ ɪຮ ᴠᴀʟɪᴅ ꜰᴏʀ %2 ᴍɪɴᴜᴛᴇຮ
 
 # utils.js
-utils.errorOccurred=❌ Λη єяяσя σ¢¢υяяє∂:\n\n%1
+utils.errorOccurred=❌ Ꭺɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ:\n\n%1
 
 # for command
-command.restartedBot=Βσт нαѕ вєєη яєѕтαятє∂
+command.restartedBot=Ᏼᴏᴛ ʜᴀຮ ʙᴇᴇɴ ʀᴇຮᴛᴀʀᴛᴇᴅ
 
 # dashboard/app.js
-app.googleApiRefreshTokenExpired=Ԍσσgℓє ΛΡΙ яєƒяєѕн тσкєη нαѕ єχριяє∂ σя вєєη яєνσкє∂, ρℓєαѕє gєт α ηєω тσкєη αт https://developers.google.com/oauthplayground/
-app.tooManyRequests=Τσσ мαηу яєqυєѕтѕ ιη тнє ℓαѕт мιηυтє. Ρℓєαѕє тяу αgαιη ℓαтєя.
-app.notPermissionChangeFbstate=Υσυ ∂σ ησт нανє ρєямιѕѕιση тσ ¢нαηgє fbstate!
-app.notFoundFbstate=Ρℓєαѕє єηтєя fbstate!
-app.changedFbstateSuccess=Ѕυ¢¢єѕѕƒυℓℓу ¢нαηgє∂ fbstate!
-app.serverError=Ѕєяνєя αη єяяσя, ρℓєαѕє тяу αgαιη ℓαтєя!
+app.googleApiRefreshTokenExpired=Ꮐᴏᴏɢʟᴇ ᎪᏢᏆ ʀᴇꜰʀᴇຮʜ ᴛᴏҡᴇɴ ʜᴀຮ ᴇхᴘɪʀᴇᴅ ᴏʀ ʙᴇᴇɴ ʀᴇᴠᴏҡᴇᴅ, ᴘʟᴇᴀຮᴇ ɢᴇᴛ ᴀ ɴᴇᴡ ᴛᴏҡᴇɴ ᴀᴛ https://developers.google.com/oauthplayground/
+app.tooManyRequests=Ꭲᴏᴏ ᴍᴀɴʏ ʀᴇǫᴜᴇຮᴛຮ ɪɴ ᴛʜᴇ ʟᴀຮᴛ ᴍɪɴᴜᴛᴇ. Ꮲʟᴇᴀຮᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ.
+app.notPermissionChangeFbstate=Ꭹᴏᴜ ᴅᴏ ɴᴏᴛ ʜᴀᴠᴇ ᴘᴇʀᴍɪຮຮɪᴏɴ ᴛᴏ ᴄʜᴀɴɢᴇ fbstate!
+app.notFoundFbstate=Ꮲʟᴇᴀຮᴇ ᴇɴᴛᴇʀ fbstate!
+app.changedFbstateSuccess=Ꮪᴜᴄᴄᴇຮຮꜰᴜʟʟʏ ᴄʜᴀɴɢᴇᴅ fbstate!
+app.serverError=Ꮪᴇʀᴠᴇʀ ᴀɴ ᴇʀʀᴏʀ, ᴘʟᴇᴀຮᴇ ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ!
