@@ -4,8 +4,8 @@
 	"description": "A simple Bot chat messenger using personal account. Made by NTKhang.",
 	"main": "index.js",
 	"engines": {
-		"node": "16.x",
-		"npm": ">=7.0.0"
+		"node": ">=18",
+		"npm": ">=9"
 	},
 	"dependencies": {
 		"@distube/ytdl-core": "^4.13.3",
@@ -52,9 +52,9 @@
 		"ws3-fca": "^2.0.1"
 	},
 	"scripts": {
-		"start": "set NODE_ENV=&& node index.js",
-		"dev": "set NODE_ENV=development&& node index.js",
-		"prod": "set NODE_ENV=production&& node index.js"
+		"start": "node index.js",
+		"dev": "node index.js",
+		"prod": "node index.js"
 	},
 	"author": "NTKhang",
 	"license": "MIT",

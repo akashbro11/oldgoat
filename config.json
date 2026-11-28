@@ -77,7 +77,7 @@
     "enable": true,
     "timeInterval": 500,
     "url": "https://uptime.botrandom30.repl.co",
-    "notes": "the value of timeInterval is seconds, url is the url you want to send the request to (automatically detected for hosting glitch or replit)"
+    "notes": "the value of timeInterval is seconds, url is the url you want to send the request to"
   },
   "autoLoadScripts": {
     "enable": false,

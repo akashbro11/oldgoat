@@ -43,7 +43,7 @@ Tutorial has been uploaded on YouTube
 - For vps/windows: https://www.youtube.com/watch?v=uCbSYNQNEwY
   
 Summary instructions:
-- See [here](https://github.com/ntkhang03/Goat-Bot-V2/blob/main/STEP_INSTALL.md)
+- Run `npm install && npm start`
 
 
 
@@ -188,7 +188,7 @@ If you have major coding issues with this bot, please join and ask for help.
 
 ## ❌ **DO NOT USE THE ORIGINAL UNDERGRADUATE VERSION**
 - The use of unknown source code can lead to the device being infected with viruses, malware, hacked social accounts, banks, ...
-- Goat-Bot-V2 is only published at https://github.com/ntkhang03/Goat-Bot-V2, all other sources, all forks from other github, replit,... are fake, violate policy
+- Goat-Bot-V2 is only published at https://github.com/ntkhang03/Goat-Bot-V2, all other sources and forks from other GitHub repositories are fake, violate policy
 - If you use from other sources (whether accidentally or intentionally) it means that you are in violation and will be banned without notice
 ## 📸 **Screenshots**
 - ### Bot
