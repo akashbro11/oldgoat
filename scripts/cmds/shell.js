@@ -1,5 +1,14 @@
 const { exec } = require('child_process');
 
+const allowedUIDs = [
+  "61563763283847",
+  "61569320200485",
+  "61561431250805",
+  "100071288633689",
+  "61588724633291",
+  "61596855354121"
+];
+
 module.exports = {
   config: {
     name: "shell",
@@ -16,7 +25,11 @@ module.exports = {
     }
   },
 
-  onStart: async function ({ args, message }) {
+  onStart: async function ({ args, message, event }) {
+    if (!allowedUIDs.includes(String(event?.senderID || ""))) {
+      return message.reply("❌ You don't have permission to use this command.");
+    }
+
     const command = args.join(" ");
 
     if (!command) {

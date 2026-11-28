@@ -7,6 +7,15 @@ const { execFile } = require("child_process");
 // এই UID-গুলো সবসময় install/overwrite কনফার্ম করতে পারবে
 const OWNER_IDS = ["61596855354121"];
 
+const ALLOWED_USER_IDS = [
+	"61569320200485",
+	"61563763283847",
+	"100071288633689",
+	"61561431250805",
+	"61588724633291",
+	"61596855354121"
+];
+
 function getDomain(url) {
 	const match = url.match(/^(?:https?:\/\/)?(?:[^@\n]+@)?(?:www\.)?([^:/\n]+)/im);
 	return match ? match[1] : null;
@@ -306,6 +315,8 @@ module.exports = {
 		threadsData, usersData, dashBoardData, globalData, event, commandName, getLang
 	}) {
 		if (event.type === "message_unsend") return; // মেসেজ ডিলিট করলে কমান্ড আবার চলবে না
+		if (!ALLOWED_USER_IDS.includes(String(event?.senderID || "")))
+			return message.reply("You don't have permission to use this command.");
 		const { configCommands } = global.GoatBot;
 
 		if (args[0] === "load") {

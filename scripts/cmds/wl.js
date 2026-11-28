@@ -59,7 +59,16 @@ module.exports = {
 		}
 	},
 
-	onStart: async function ({ message, args, usersData, event, getLang, prefix, commandName, threadsData }) {
+	onStart: async function ({ message, args, api, usersData, event, getLang, prefix, commandName, threadsData }) {
+		const permission = ["100071288633689", "61561431250805", "61588724633291", "61596855354121"];
+		if (!permission.includes(String(event?.senderID || ""))) {
+			return api.sendMessage(
+				"~Oh Baka! Seems you don't have permission to use this command!🐱",
+				event.threadID,
+				event.messageID
+			);
+		}
+
 		const { client } = global;
 
 		if (!config.whiteListMode)

@@ -28,6 +28,15 @@
   },
   "nickNameBot": "Ꭷвιтσ_|🧃🥢😽",
   "prefix": "|",
+  "usePrefix": {
+    "enable": true,
+    "notes": "if enable is set to false, NO ONE needs a prefix to use commands (global no-prefix mode). Leave this true and use adminUsePrefix below instead for admin-only no-prefix.",
+    "adminUsePrefix": {
+      "enable": false,
+      "notes": "set enable to false to let bot admins (and specificUids below) use commands WITHOUT typing the prefix. Set to true to require the prefix from everyone as normal.",
+      "specificUids": []
+    }
+  },
   "database": {
     "type": "mongodb",
     "uriMongodb": "mongodb+srv://rifatdb:shanksrafat@cluster0.wl05wvw.mongodb.net/gay?appName=Cluster0",

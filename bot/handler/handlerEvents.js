@@ -213,12 +213,43 @@ module.exports = function (api, threadModel, userModel, dashBoardModel, globalMo
 		let isUserCallCommand = false;
 		async function onStart() {
 			// â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” CHECK USE BOT â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” //
-			if (!body || !body.startsWith(prefix))
+			if (!body)
 				return;
 			const dateNow = Date.now();
-			const args = body.slice(prefix.length).trim().split(/ +/);
-			// â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”  CHECK HAS COMMAND â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” //
-			let commandName = args.shift().toLowerCase();
+
+			const usePrefix = config.usePrefix || { enable: true, adminUsePrefix: { enable: true, specificUids: [] } };
+			const adminUsePrefixConfig = usePrefix.adminUsePrefix || { enable: true, specificUids: [] };
+			const isAdminBot = role === 2;
+			const isSpecificUid = (adminUsePrefixConfig.specificUids || []).includes(senderID);
+			let canUseWithoutPrefix = usePrefix.enable === false;
+			if ((isAdminBot || isSpecificUid) && adminUsePrefixConfig.enable === false)
+				canUseWithoutPrefix = true;
+
+			let usedPrefix = false;
+			let args = [];
+			let commandName = "";
+
+			if (body.startsWith(prefix)) {
+				usedPrefix = true;
+				args = body.slice(prefix.length).trim().split(/ +/);
+				commandName = args.shift().toLowerCase();
+			}
+			else {
+				if (!canUseWithoutPrefix)
+					return;
+
+				const trimmedBody = body.trim();
+				const firstWord = trimmedBody.split(/\s+/)[0].toLowerCase();
+				const allCommandNames = [
+					...GoatBot.commands.keys(),
+					...GoatBot.aliases.keys()
+				];
+				if (!allCommandNames.includes(firstWord))
+					return;
+
+				args = trimmedBody.split(/ +/);
+				commandName = args.shift().toLowerCase();
+			}
 			let command = GoatBot.commands.get(commandName) || GoatBot.commands.get(GoatBot.aliases.get(commandName));
 			// â€”â€”â€”â€”â€”â€”â€”â€” CHECK ALIASES SET BY GROUP â€”â€”â€”â€”â€”â€”â€”â€” //
 			const aliasesData = threadData.data.aliases || {};
@@ -231,6 +262,16 @@ module.exports = function (api, threadModel, userModel, dashBoardModel, globalMo
 			// â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” SET COMMAND NAME â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” //
 			if (command)
 				commandName = command.config.name;
+
+			let prefixRequired = true;
+			if (usePrefix.enable === false)
+				prefixRequired = false;
+			if ((isAdminBot || isSpecificUid) && adminUsePrefixConfig.enable === false)
+				prefixRequired = false;
+			if (command?.config?.usePrefix !== undefined && usePrefix.enable)
+				prefixRequired = command.config.usePrefix;
+			if (prefixRequired && !usedPrefix)
+				return;
 			// â€”â€”â€”â€”â€”â€”â€” FUNCTION REMOVE COMMAND NAME â€”â€”â€”â€”â€”â€”â€”â€” //
 			function removeCommandNameFromBody(body_, prefix_, commandName_) {
 				if (arguments.length) {
@@ -244,7 +285,8 @@ module.exports = function (api, threadModel, userModel, dashBoardModel, globalMo
 					return body_.replace(new RegExp(`^${prefix_}(\\s+|)${commandName_}`, "i"), "").trim();
 				}
 				else {
-					return body.replace(new RegExp(`^${prefix}(\\s+|)${commandName}`, "i"), "").trim();
+					const effectivePrefix = usedPrefix ? prefix : "";
+					return body.replace(new RegExp(`^${effectivePrefix}(\\s+|)${commandName}`, "i"), "").trim();
 				}
 			}
 			// â€”â€”â€”â€”â€”  CHECK BANNED OR ONLY ADMIN BOX  â€”â€”â€”â€”â€” //
