@@ -12,7 +12,7 @@ module.exports = function (defaultFuncs, api, ctx) {
 			rejectFunc = reject;
 		});
 
-		if (!callback) {
+		if (typeof callback !== "function") {
 			callback = function (err, friendList) {
 				if (err) {
 					return rejectFunc(err);

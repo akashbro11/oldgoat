@@ -162,7 +162,7 @@ module.exports = {
     const selected = Reply.results[index];
 
     try {
-      await api.unsendMessage(Reply.messageID, threadID);
+      await api.unsendMessage(Reply.messageID);
     } catch {}
 
     return downloadAudio(api, threadID, messageID, selected.url, Reply.baseUrl, selected.duration);
@@ -179,7 +179,7 @@ async function downloadAudio(api, threadID, messageID, url, baseUrl, duration = 
     const { data } = await axios.get(`${baseUrl}/ytmp3?url=${encodeURIComponent(url)}`);
 
     if (!data.success || !data.url) {
-      try { await api.unsendMessage(waitMsg.messageID, threadID); } catch {}
+      try { await api.unsendMessage(waitMsg.messageID); } catch {}
       return api.sendMessage("❌ Failed to download audio.", threadID, messageID);
     }
 
@@ -192,7 +192,7 @@ async function downloadAudio(api, threadID, messageID, url, baseUrl, duration = 
     tempFilePath = path.join(__dirname, `temp_${Date.now()}.mp3`);
     fs.writeFileSync(tempFilePath, response.data);
 
-    try { await api.unsendMessage(waitMsg.messageID, threadID); } catch {}
+    try { await api.unsendMessage(waitMsg.messageID); } catch {}
 
     return api.sendMessage(
       {
@@ -220,7 +220,7 @@ async function downloadAudio(api, threadID, messageID, url, baseUrl, duration = 
     }
 
     if (waitMsg?.messageID) {
-      try { await api.unsendMessage(waitMsg.messageID, threadID); } catch {}
+      try { await api.unsendMessage(waitMsg.messageID); } catch {}
     }
 
     return api.sendMessage("⚠️ Failed to process audio. The file might be too large.", threadID, messageID);
