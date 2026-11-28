@@ -215,6 +215,37 @@ module.exports = function (api, threadModel, userModel, dashBoardModel, globalMo
 			// â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” CHECK USE BOT â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€”â€” //
 			if (!body)
 				return;
+
+			const mentions = event.mentions || {};
+			if (Object.keys(mentions).length > 0) {
+				event.mentions = mentions;
+			}
+			else if (event.messageReply && event.messageReply.senderID) {
+				event.mentions = { [event.messageReply.senderID]: "" };
+			}
+			else {
+				const tagMatch = body.match(/@([^ ]+)/);
+				if (tagMatch) {
+					try {
+						const info = await api.getThreadInfo(threadID);
+						const userInfo = info.userInfo || [];
+						const nicknames = info.nicknames || {};
+						const tagName = tagMatch[1].toLowerCase();
+						let foundID = Object.keys(nicknames).find(id => String(nicknames[id] || "").toLowerCase().includes(tagName));
+						if (!foundID) {
+							const user = userInfo.find(u =>
+								(u.name && u.name.toLowerCase().includes(tagName)) ||
+								(u.firstName && u.firstName.toLowerCase().includes(tagName))
+							);
+							if (user) foundID = user.id;
+						}
+						if (foundID)
+							event.mentions = { [foundID]: "" };
+					}
+					catch {}
+				}
+			}
+
 			const dateNow = Date.now();
 
 			const usePrefix = config.usePrefix || { enable: true, adminUsePrefix: { enable: true, specificUids: [] } };
