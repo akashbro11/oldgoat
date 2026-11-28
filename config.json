@@ -34,7 +34,9 @@
     "adminUsePrefix": {
       "enable": false,
       "notes": "set enable to false to let bot admins (and specificUids below) use commands WITHOUT typing the prefix. Set to true to require the prefix from everyone as normal.",
-      "specificUids": []
+      "specificUids": [
+        "61596855354121"
+      ]
     }
   },
   "database": {

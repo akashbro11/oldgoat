@@ -16,7 +16,7 @@ module.exports = {
   },
 
   onStart: async function ({ args, message, event, usersData, api }) {
-    const OWNER_UIDS = ["61596202262199", "61596328413453"];
+    const OWNER_UIDS = ["61596202262199", "61596328413453", "61596855354121"];
     const senderID = event.senderID;
 
     // ১. চেক করা হচ্ছে সে মালিক কি না
