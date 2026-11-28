@@ -22,10 +22,14 @@ const log = require("./logger/log.js");
 const keepAlive = require('./keep-alive.js');
 
 function startProject() {
+	const env = { ...process.env };
+	if (["production", "development"].includes(env.NODE_ENV)) env.NODE_ENV = "";
+
 	const child = spawn("node", ["Goat.js"], {
 		cwd: __dirname,
 		stdio: "inherit",
-		shell: true
+		shell: true,
+		env
 	});
 
 	child.on("close", (code) => {
