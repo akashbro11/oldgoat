@@ -97,7 +97,7 @@ function listenMqtt(defaultFuncs, api, ctx, globalCallback) {
 		},
 		keepalive: 60,
 		reschedulePings: true,
-		reconnectPeriod: 3
+		reconnectPeriod: 3000
 	};
 
 	if (typeof ctx.globalOptions.proxy != "undefined") {
