@@ -19,7 +19,6 @@
 
 process.on('unhandledRejection', error => console.log(error));
 process.on('uncaughtException', error => console.log(error));
-setInterval(() => console.log(`[MEM] rss=${Math.round(process.memoryUsage().rss / 1048576)}MB heap=${Math.round(process.memoryUsage().heapUsed / 1048576)}MB`), 30 * 60 * 1000).unref();
 
 const axios = require("axios");
 const fs = require("fs-extra");
