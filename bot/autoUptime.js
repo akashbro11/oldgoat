@@ -28,12 +28,9 @@ setTimeout(async function autoUptime() {
 	}
 	catch (e) {
 		const err = e.response?.data || e;
-				if (status == 'ok')
-			status = 'failed';
-		else {
-			global.timeOutUptime = setTimeout(autoUptime, (config.autoUptime.timeInterval || 180) * 1000);
+		if (status != 'ok')
 			return;
-		}
+		status = 'failed';
 
 		if (err.statusAccountBot == "can't login") {
 			log.err("UPTIME", "Can't login account bot");
