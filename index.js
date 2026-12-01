@@ -36,10 +36,10 @@ function startProject() {
 		env
 	});
 
-	child.on("close", (code) => {
-		if (code == 2) {
+		child.on("close", (code, signal) => {
+		if (code === 2 || signal || (code !== 0 && code !== null)) {
 			log.info("Restarting Project...");
-			startProject();
+			setTimeout(startProject, 3000);
 		}
 	});
 }
